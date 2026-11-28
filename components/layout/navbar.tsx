@@ -21,7 +21,7 @@ export function Navbar() {
     <header className=" sticky top-0 z-50  border-b border-border bg-background/90 backdrop-blur-xl">
       <nav className="site-container flex h-20 items-center justify-between">
         <Link href="#home" className="text-2xl font-bold tracking-tight">
-          IBRA<span className="text-accent">.</span>
+          Eng Ibroz<span className="text-accent">.</span>
         </Link>
 
         <div className="hidden items-center gap-8 md:flex">

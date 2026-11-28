@@ -15,7 +15,7 @@ export function Footer() {
               href="#home"
               className="text-xl font-bold"
             >
-              IBRA<span className="text-accent">.</span>
+              EngIbroz<span className="text-accent">.</span>
             </Link>
 
             <p className="mt-2 text-xs text-muted">
@@ -25,7 +25,7 @@ export function Footer() {
 
           <div className="flex items-center gap-5">
             <a
-              href="YOUR_GITHUB_URL"
+              href="https://github.com/ibrozdev"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
@@ -35,7 +35,7 @@ export function Footer() {
             </a>
 
             <a
-              href="YOUR_LINKEDIN_URL"
+              href="https://www.linkedin.com/in/ibrahim-hassan23"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
@@ -56,7 +56,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 border-t border-border pt-6 text-center text-xs text-muted">
-          © 2026 Ibra. All rights reserved.
+          © 2026 Eng Ibroz. All rights reserved.
         </div>
 
       </div>
