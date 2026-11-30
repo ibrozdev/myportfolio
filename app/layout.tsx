@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-import {ThemeProvider} from "@/components/providers/theme-provider";
-
+import { ThemeProvider } from "@/components/providers/theme-provider";
+import WhatsAppButton from "@/components/ui/whatsapp-button";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -13,8 +13,6 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
-import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
@@ -51,6 +49,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "Ibrahim Hassan Ahmed Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Eng ibroz — Full-Stack Software Engineer Portfolio",
+      },
+    ],
   },
 
   twitter: {
@@ -58,19 +64,24 @@ export const metadata: Metadata = {
     title: "Ibrahim Hassan Ahmed | Full-Stack Software Engineer",
     description:
       "Software engineering portfolio showcasing web applications, backend systems, and digital solutions.",
+    images: ["/og-image.png"],
   },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
           {children}
         </ThemeProvider>
+        <WhatsAppButton />
       </body>
     </html>
   );
