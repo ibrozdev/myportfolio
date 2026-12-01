@@ -6,7 +6,7 @@ import { FaWhatsapp } from "react-icons/fa";
 
 export default function WhatsAppButton() {
   const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER ;
-  const message = "Hello, I visited your portfolio and would like to discuss a project.";
+  const message = "Hello, saxib! I visited your portfolio and would like to discuss a project.";
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

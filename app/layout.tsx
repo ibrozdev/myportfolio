@@ -20,6 +20,10 @@ export const metadata: Metadata = {
     template: "%s | Ibrahim Hassan Ahmed",
   },
 
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  ),
+
   description:
     "Ibrahim Hassan Ahmed is a Full-Stack Software Engineer specializing in web applications, backend systems, REST APIs, and database-driven solutions.",
 
@@ -78,9 +82,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
-        <ThemeProvider>
-          {children}
-        </ThemeProvider>
+        <ThemeProvider>{children}</ThemeProvider>
         <WhatsAppButton />
       </body>
     </html>
